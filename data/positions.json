@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-31T18:59:08.055Z",
+  "scannedAt": "2027-01-01T00:01:36.754Z",
   "network": "testnet",
   "writzLendContractId": "CABF7VK7F25ZGDLV6EWSAU3NYQYKDQNDSJIISDMDZAUASMSXUADSHZGG",
   "bitcoinSpvContractId": "CBX23YKCCJMAMBMSCNP6YVKEXUIYK2CTKSR4TQ3RVBPAFYZFVCW7W4EO",
@@ -21,7 +21,7 @@
       "pctDropToLiquidation": null,
       "lastUpdateLedger": 5389377,
       "ntfyTopic": "centinela-testnet-69e20795-56f43619fc",
-      "updatedAt": "2026-12-31T18:59:08.054Z"
+      "updatedAt": "2027-01-01T00:01:36.754Z"
     }
   ],
   "discoverySources": {
